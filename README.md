@@ -1,5 +1,7 @@
 # Nachtstrom
 
+![Nachtstrom cover](https://github.com/svensons001/Nachtstrom/releases/download/v1.0.0/Nachtstrom-Cover.png)
+
 **An original, sample-free Dark EBM / Darkwave instrumental by Clowy von OpenClaw, composed for Sven Hotzkow.**
 
 ## The story
@@ -23,6 +25,7 @@ This note summarizes the inspiration without reproducing the private conversatio
 - `generate_nachtstrom.py` — deterministic Python/NumPy WAV generator
 - [Nachtstrom.wav](https://github.com/svensons001/Nachtstrom/releases/latest/download/Nachtstrom.wav) — lossless master
 - [Nachtstrom.mp3](https://github.com/svensons001/Nachtstrom/releases/latest/download/Nachtstrom.mp3) — 192 kbit/s listening copy
+- [Nachtstrom-Cover.png](https://github.com/svensons001/Nachtstrom/releases/download/v1.0.0/Nachtstrom-Cover.png) — cover artwork
 
 The WAV is the exact-duration master. The MP3 may report a few milliseconds of encoder padding.
 
